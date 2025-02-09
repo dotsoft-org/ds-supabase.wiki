@@ -1,4 +1,4 @@
-## SupabaseClient Class
+# SupabaseClient Class
 
 ## `SupabaseClient:create(url, key)`
 Initializes a new Supabase client. 
