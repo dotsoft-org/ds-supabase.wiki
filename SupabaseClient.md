@@ -1,6 +1,6 @@
 ## SupabaseClient Class
 
-### `SupabaseClient:create(url, key)`
+## `SupabaseClient:create(url, key)`
 Initializes a new Supabase client. 
 
 **Parameters**:
@@ -15,7 +15,7 @@ Initializes a new Supabase client.
 local client = SupabaseClient:create("https://your-project.supabase.co", "your-anon-key")
 ```
 
-### `SupabaseClient:from(tableName)`  
+## `SupabaseClient:from(tableName)`  
 Creates a query builder instance for interacting with a specific database table.  
 
 **Parameters**:  
