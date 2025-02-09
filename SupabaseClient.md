@@ -13,6 +13,7 @@ Initializes a new Supabase client.
 **Example**:
 ```lua
 local client = SupabaseClient:create("https://your-project.supabase.co", "your-anon-key")
+```
 
 ### `SupabaseClient:from(tableName)`  
 Creates a query builder instance for interacting with a specific database table.  
@@ -27,3 +28,4 @@ Creates a query builder instance for interacting with a specific database table.
 ```lua
 local query = client:from("players") 
 -- Prepares to query the 'players' table
+```
